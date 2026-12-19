@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bibhu Asish Panda — Portfolio
 
-## Getting Started
+Personal portfolio website showcasing my work and skills in VLSI design, RTL development, ASIC design, and functional verification.
 
-First, run the development server:
+## Built With
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Motion
+- Three.js
+
+## Features
+
+- Responsive portfolio design
+- Animated circuit-themed background
+- Semiconductor chip visual
+- Technical skills and project showcase
+- Experience and education
+- Certifications and research interests
+- Contact and social links
+
+## Run Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
+**Bibhu Asish Panda**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- GitHub: https://github.com/BibhuAsish1925
+- Email: bibhuasish1925@gmail.com
