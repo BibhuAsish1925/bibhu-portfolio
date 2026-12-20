@@ -57,7 +57,7 @@ const projects = [
   {
     no: "03",
     title: "16×8 7T SRAM Array",
-    categories: ["MEMORY DESIGN", "ASIC DESIGN", "LOW-POWER DESIGN"],
+    categories: ["MEMORY DESIGN", "LOW-POWER DESIGN"],
     description: "A custom SRAM array project exploring memory-cell architecture and important memory design characteristics.",
     tags: ["SRAM", "CMOS", "Memory Architecture"],
     color: "#FACC15",
@@ -89,6 +89,16 @@ const projects = [
     tags: ["ESP32", "Sensors", "Embedded C"],
     color: "#38BDF8",
     link: "https://github.com/BibhuAsish1925/Dual-Ultrasonic-sensor-based-Obstacle-detection-and-avoidance-robot.git"
+  },
+  {
+    no: "07",
+    title: "ESP32-Based Health Monitoring System",
+    categories: ["EMBEDDED SYSTEMS"],
+    description:
+      "An ESP32-based health monitoring mini project exploring embedded hardware and sensor-based health monitoring applications.",
+    tags: ["ESP32", "Health Monitoring", "Embedded Systems"],
+    color: "#FB923C",
+    link: "https://github.com/BibhuAsish1925/ESP-32-based-Health-Monitoring-Mini-Project",
   },
 ];
 
