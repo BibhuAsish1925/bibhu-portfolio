@@ -677,8 +677,8 @@ export default function Home() {
             <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-slate-400 sm:text-base">Interested in VLSI design, semiconductor technology, or collaboration? Feel free to connect with me.</p>
             <div className="mt-9 flex flex-wrap justify-center gap-4">
               <a href="mailto:bibhuasish1925@gmail.com" className="rounded-lg border border-cyan-300/35 px-6 py-3 text-sm text-cyan-200 transition hover:bg-cyan-300 hover:text-[#04101b]">Email Me ↗</a>
-              <a href="https://github.com/BibhuAsish1925" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-violet-300/35 px-6 py-3 text-sm text-violet-200 transition hover:bg-violet-300/10">GitHub ↗</a>
-              <a href="https://www.linkedin.com/in/bibhu-asish-panda-05332b288YOUR_LINKEDIN_PROFILE_URL" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-blue-300/35 px-6 py-3 text-sm text-blue-200 transition hover:bg-blue-300/10">LinkedIn ↗</a>
+              <a href="https://github.com/BibhuAsish1925" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-violet-300/35 px-6 py-3 text-sm text-violet-200 transition hover:bg-violet-300/10">GitHub ↗</a>             
+              <a href="https://www.linkedin.com/in/bibhu-asish-panda-05332b288" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-blue-300/35 px-6 py-3 text-sm text-blue-200 transition hover:bg-blue-300/10"> LinkedIn ↗ </a>
             </div>
             <p className="mt-5 text-sm text-slate-400">bibhuasish1925@gmail.com</p>
             <Panel className="mt-12 p-7"><p className="font-mono text-[10px] tracking-[0.2em] text-slate-500">CONNECTION STATUS</p><p className="mt-3 text-lg font-semibold text-green-300">Open to Relevant Opportunities</p><p className="mt-2 text-sm text-slate-400">VLSI Design · RTL Development · Functional Verification</p></Panel>
