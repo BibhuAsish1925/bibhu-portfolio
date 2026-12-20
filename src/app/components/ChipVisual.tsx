@@ -29,8 +29,8 @@ export default function ChipVisual({
       {/* Soft halo behind the package */}
       <motion.div
         aria-hidden="true"
-        className="absolute inset-[12%] -z-10 rounded-full bg-cyan-400/20 blur-[65px]"
-        animate={reduceMotion ? undefined : { opacity: [0.35, 0.7, 0.35], scale: [0.9, 1.08, 0.9] }}
+        className="absolute inset-[12%] -z-10 rounded-full bg-cyan-400/30 blur-[72px]"
+        animate={reduceMotion ? undefined : { opacity: [0.48, 0.92, 0.48], scale: [0.9, 1.08, 0.9] }}
         transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
       />
 
@@ -41,7 +41,7 @@ export default function ChipVisual({
         className="pointer-events-none absolute inset-0 z-0 h-full w-full overflow-visible"
         fill="none"
       >
-        <g stroke="#00E5FF" strokeOpacity=".38" strokeWidth="1.2">
+        <g stroke="#00E5FF" strokeOpacity=".62" strokeWidth="1.2">
           <path d="M18 105H105L132 132H180" />
           <path d="M0 315H92L125 282H170" />
           <path d="M460 120H515L544 91H630" />
@@ -80,19 +80,19 @@ export default function ChipVisual({
       <div className="relative z-10 rounded-[28px] p-[1px]">
         <motion.div
           aria-hidden="true"
-          className="absolute -inset-px rounded-[28px] bg-gradient-to-br from-cyan-300/70 via-violet-500/35 to-pink-400/55 blur-[1px]"
-          animate={reduceMotion ? undefined : { opacity: [0.55, 1, 0.55] }}
+          className="absolute -inset-px rounded-[28px] bg-gradient-to-br from-cyan-200/95 via-violet-400/70 to-pink-300/85 blur-[1px]"
+          animate={reduceMotion ? undefined : { opacity: [0.72, 1, 0.72] }}
           transition={{ duration: 3.8, repeat: Infinity, ease: "easeInOut" }}
         />
-        <div className="relative overflow-hidden rounded-[27px] border border-cyan-200/20 bg-[#06101f]/90 shadow-[0_18px_70px_rgba(0,229,255,0.12),inset_0_0_35px_rgba(56,189,248,0.06)]">
-          <div className="pointer-events-none absolute inset-0 z-10 bg-[linear-gradient(115deg,transparent_20%,rgba(0,229,255,0.08)_48%,transparent_72%)]" />
+        <div className="relative overflow-hidden rounded-[27px] border border-cyan-200/45 bg-[#06101f]/90 shadow-[0_18px_70px_rgba(0,229,255,0.22),inset_0_0_35px_rgba(56,189,248,0.12)]">
+          <div className="pointer-events-none absolute inset-0 z-10 bg-[linear-gradient(115deg,transparent_20%,rgba(0,229,255,0.14)_48%,transparent_72%)]" />
           <Image
             src={src}
             alt={alt}
             width={1100}
             height={820}
             priority
-            className="relative z-0 h-auto w-full object-contain drop-shadow-[0_0_30px_rgba(0,229,255,0.2)]"
+            className="relative z-0 h-auto w-full object-contain drop-shadow-[0_0_30px_rgba(0,229,255,0.34)]"
           />
           <motion.div
             aria-hidden="true"

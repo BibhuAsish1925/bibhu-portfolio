@@ -38,55 +38,55 @@ const skillGroups = [
 const projects = [
   {
     no: "01",
-    title: "64-bit Pipelined ALU",
+    title: "5-Stage Pipelined 64-Bit ALU from RTL to GDSII",
     categories: ["DIGITAL DESIGN", "ASIC DESIGN"],
-    description: "A pipelined arithmetic logic unit exploring RTL microarchitecture, arithmetic operations, and functional verification.",
-    tags: ["Verilog", "RTL Design", "Verification"],
+    description: "Implemented a 64-bit 5-stage pipelined ALU from RTL to GDSII, covering SystemVerilog design, functional verification, FPGA analysis, ASIC synthesis, SKY130A physical design, timing analysis, and physical verification.",
+    tags: ["SystemVerilog", "OpenLane", "RTL-to-GDSII"],
     color: "#00E5FF",
     link: "https://github.com/BibhuAsish1925/Designing-and-Optimizing-a-5-Stage-Pipelined-64-Bit-ALU-from-RTL-to-GDSII.git"
   },
   {
     no: "02",
-    title: "AXI4-Lite ASIC RTL Subsystem",
+    title: "AXI4-Lite RTL Subsystem with RAM and GPIO Peripherals",
     categories: ["ASIC DESIGN", "DIGITAL DESIGN"],
-    description: "An RTL subsystem based on the AXI4-Lite interface, focusing on bus transactions, design integration, and verification.",
-    tags: ["SystemVerilog", "AXI4-Lite", "ASIC Flow"],
+    description: "Developed a SystemVerilog AXI4-Lite subsystem with memory-mapped RAM and GPIO peripherals, covering protocol verification, ASIC synthesis, timing analysis, and synthesized-netlist validation.",
+    tags: ["SystemVerilog", "Xilix Vivado", "Verilator Lint"],
     color: "#8B5CF6",
     link: "https://github.com/BibhuAsish1925/AXI4-Lite-ASIC-RTL-Subsystem-with-RAM-and-GPIO-Peripherals.git"
   },
   {
     no: "03",
-    title: "16×8 7T SRAM Array",
-    categories: ["MEMORY DESIGN", "LOW-POWER DESIGN"],
-    description: "A custom SRAM array project exploring memory-cell architecture and important memory design characteristics.",
-    tags: ["SRAM", "CMOS", "Memory Architecture"],
+    title: "Power-Efficient 16x8 7T-SRAM Array Design and Layout Implementation",
+    categories: ["ANALOG IC DESIGN", "MEMORY DESIGN", "LOW-POWER DESIGN"],
+    description: "Designed and implemented a 16×8 7T SRAM array in 180nm CMOS using Cadence Virtuoso, including memory cells, peripheral circuits, custom layout, and DRC/LVS verification.",
+    tags: ["SRAM Memory Architecture", "Cadence Virtuoso", "Netgen"],
     color: "#FACC15",
     link: "https://github.com/BibhuAsish1925/Power-Efficient-16x8-SRAM-Array-Design-and-Layout-Implementation-using-a-Low-Power-7T-SRAM-Cell.git"
   },
   {
     no: "04",
-    title: "MEMS Microphone Analog Front-End",
+    title: "MEMS Microphone Analog Front-End IC Design",
     categories: ["ANALOG IC DESIGN", "CMOS"],
-    description: "An analog front-end design study for a MEMS microphone application, exploring circuit design and simulation.",
-    tags: ["CMOS", "Xschem", "Ngspice"],
+    description: "Designed a MEMS microphone analog front-end using Xschem, Ngspice, Magic and Netgen covering microphone modeling, op-amp simulation, schematic development, and layout preparation.",
+    tags: ["CMOS", "Xschem", "Ngspice", "Magic"],
     color: "#F472B6",
     link: "https://github.com/BibhuAsish1925/MEMS-Microphone-Analog-Front-End-IC-Design.git"
   },
   {
     no: "05",
-    title: "Power-Efficient Approximate Multiplier",
+    title: "Power-efficient Approximate Multiplier via Clock-gating",
     categories: ["LOW-POWER DESIGN", "DIGITAL DESIGN"],
-    description: "An approximate arithmetic design project investigating power-conscious hardware implementation techniques.",
-    tags: ["Verilog", "Arithmetic Design", "Low Power"],
+    description: "Designed a power-efficient approximate multiplier using Verilog, clock gating, and optimized adder architectures, exploring hierarchical implementations and power-area-delay-accuracy trade-offs.",
+    tags: ["Verilog", "Low Power", "Xilix Vivado"],
     color: "#39FF88",
     link: "https://github.com/BibhuAsish1925/Power-efficient-Approximate-Multiplier-via-Clock-gating.git"
   },
   {
     no: "06",
-    title: "Dual-Ultrasonic Obstacle Detection Robot",
+    title: "Dual Ultrasonic sensor based Obstacle detection and avoidance robot",
     categories: ["EMBEDDED SYSTEMS"],
-    description: "An embedded hardware project using dual ultrasonic sensing for obstacle detection and autonomous navigation.",
-    tags: ["ESP32", "Sensors", "Embedded C"],
+    description: "Developed an ESP32-based autonomous robot using dual ultrasonic sensors and servo-driven radar scanning for obstacle detection, avoidance, and intelligent navigation.",
+    tags: ["ESP32", "Arduino IDE", "Embedded C"],
     color: "#38BDF8",
     link: "https://github.com/BibhuAsish1925/Dual-Ultrasonic-sensor-based-Obstacle-detection-and-avoidance-robot.git"
   },
@@ -94,9 +94,8 @@ const projects = [
     no: "07",
     title: "ESP32-Based Health Monitoring System",
     categories: ["EMBEDDED SYSTEMS"],
-    description:
-      "An ESP32-based health monitoring mini project exploring embedded hardware and sensor-based health monitoring applications.",
-    tags: ["ESP32", "Health Monitoring", "Embedded Systems"],
+    description: "Developed an ESP32-based IoT health monitoring system to track heart rate, SpO₂, temperature, humidity, and skin dryness, with OLED, serial, and Blynk dashboard output.",
+    tags: ["ESP32", "Arduino IDE", "Embedded C"],
     color: "#FB923C",
     link: "https://github.com/BibhuAsish1925/ESP-32-based-Health-Monitoring-Mini-Project",
   },
@@ -111,7 +110,7 @@ const labs = [
 ];
 
 const experience = [
-  { type: "VLSI VERIFICATION INTERNSHIP / TRAINING", title: "VLSI Verification", org: "Maven Silicon · Bengaluru", text: "Completed structured training in Verilog, SystemVerilog, and foundational UVM concepts. Developed an understanding of RTL verification methodologies, testbench development, and the fundamentals of functional verification in digital design.", color: "#00E5FF" },
+  /*{ type: "VLSI VERIFICATION INTERNSHIP / TRAINING", title: "VLSI Verification", org: "Maven Silicon · Bengaluru", text: "Completed structured training in Verilog, SystemVerilog, and foundational UVM concepts. Developed an understanding of RTL verification methodologies, testbench development, and the fundamentals of functional verification in digital design.", color: "#00E5FF" },*/
   { type: "ANALOG IC DESIGN INTERNSHIP", title: "Analog IC Design Intern", org: "Silicon University · Bhubaneswar", text: "Worked on analog integrated circuit design through a MEMS microphone Analog Front-End project. Explored analog CMOS circuit design, schematic development, circuit simulation, and performance analysis using EDA tools.", color: "#F472B6" },
   { type: "DIGITAL CMOS VLSI INTERNSHIP", title: "Digital CMOS VLSI Design and Verification Intern", org: "Silicon University · Bhubaneswar", text: "Gained foundational knowledge of digital CMOS VLSI design and verification. Learned Verilog HDL and basic RTL design concepts, including the development and simulation of digital logic circuits.", color: "#8B5CF6" },
   { type: "CLOUD TECHNOLOGY INTERNSHIP", title: "AWS Masters Intern", org: "Ingenious-Tech World", text: "Completed introductory training in Amazon Web Services (AWS), gaining exposure to cloud computing concepts and the AWS environment, along with its basic services and applications.", color: "#FACC15" },
@@ -360,7 +359,7 @@ export default function Home() {
           <div className="mx-auto grid w-full max-w-7xl items-center gap-14 lg:grid-cols-[1.02fr_0.98fr]">
             <div className="text-center lg:text-left">
               <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="mb-6 inline-flex items-center gap-3 rounded-full border border-cyan-300/20 bg-cyan-300/[0.05] px-4 py-2 font-mono text-[10px] tracking-[0.16em] text-cyan-200 sm:text-xs">
-                <span className="signal-pulse h-2 w-2 rounded-full bg-green-400" /> VLSI ENGINEER <span className="text-violet-300">/</span> RTL <span className="text-pink-300">/</span> ASIC
+              <span className="signal-pulse h-2 w-2 rounded-full bg-green-400" /> VLSI ENGINEER <span className="text-violet-300">/</span> ASIC <span className="text-pink-300">/</span> RTL <span className="text-violet-300">/</span> VERIFICATION <span className="text-pink-300">/</span> PD
               </motion.p>
               <motion.h1 initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl xl:text-6xl">
                 <span className="signal-text">Bibhu Asish Panda</span>
@@ -372,7 +371,7 @@ export default function Home() {
                 Electronics and Communication Engineering graduate specializing in VLSI design, RTL development, and functional verification. Skilled in Verilog/SystemVerilog, ASIC design methodologies, CMOS fundamentals, and memory architectures, with hands-on experience across digital design, verification, and physical implementation. Passionate about semiconductor technology and innovative chip design.
               </motion.p>
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-7 flex flex-wrap justify-center gap-2 lg:justify-start">
-                {["Verilog", "SystemVerilog", "ASIC Design", "RTL Verification"].map((tag, i) => <span key={tag} className="rounded-md border px-3 py-2 font-mono text-[11px]" style={{ borderColor: ["#00E5FF44", "#8B5CF644", "#F472B644", "#39FF8844"][i], color: ["#8DEEFF", "#B9A4FF", "#F6A8D2", "#8EF5B6"][i], background: "rgba(255,255,255,0.025)" }}>{tag}</span>)}
+                {["ASIC Design", "RTL Design", "Verification", "Physical Design", "RTL-to-GDSII"].map((tag, i) => <span key={tag} className="rounded-md border px-3 py-2 font-mono text-[11px]" style={{ borderColor: ["#00E5FF44", "#8B5CF644", "#F472B644", "#39FF8844"][i], color: ["#8DEEFF", "#B9A4FF","#8b5cf6", "#F6A8D2", "#8EF5B6"][i], background: "rgba(255,255,255,0.025)" }}>{tag}</span>)}
               </motion.div>
               <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.55 }} className="mt-9 flex flex-wrap justify-center gap-4 lg:justify-start">
                 <a href="#projects" className="rounded-lg bg-gradient-to-r from-cyan-300 to-sky-400 px-6 py-3 text-sm font-bold text-[#04101b] transition hover:shadow-[0_0_28px_rgba(0,229,255,0.2)]">Explore Projects →</a>
@@ -408,17 +407,63 @@ export default function Home() {
           <motion.div animate={{ y: [0, 7, 0] }} transition={{ duration: 2.8, repeat: Infinity }} className="absolute bottom-5 left-1/2 -translate-x-1/2 font-mono text-[9px] tracking-[0.2em] text-slate-500">SCROLL TO EXPLORE ↓</motion.div>
         </section>
 
-        {/* ABOUT */}
-        <section id="about" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
-          <div className="mx-auto max-w-7xl">
-            <SectionHeading index="01" eyebrow="PROFILE" title="About" accent="Me" />
-            <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.65 }} className="max-w-4xl space-y-5 text-sm leading-8 text-slate-300 sm:text-base">
-              <p>I am Bibhu Asish Panda, an Electronics and Communication Engineering graduate with a strong passion for semiconductor technology and integrated circuit design. I am driven by curiosity about how electronic systems work at the silicon level and how innovative engineering can shape the future of computing.</p>
-              <p>I consider myself a dedicated and detail-oriented learner who values analytical thinking, problem-solving, and continuous improvement. I enjoy exploring new technologies, understanding complex concepts, and translating theoretical knowledge into practical engineering skills.</p>
-              <p>My professional ambition is to build a career in the semiconductor industry, contribute to meaningful hardware development, and continuously grow as a versatile VLSI engineer. I am always eager to take on new challenges, collaborate with like-minded professionals, and expand my understanding of the evolving semiconductor landscape.</p>
-            </motion.div>
-          </div>
-        </section>
+
+      {/* ABOUT */}
+      <section id="about" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
+        <div className="mx-auto max-w-7xl">
+          <SectionHeading index="01" eyebrow="PROFILE" title="About" accent="Me" />
+
+          <motion.div
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.65 }}
+            className="mt-10 grid grid-cols-1 items-center gap-12 md:grid-cols-[0.8fr_1.5fr] md:gap-16"
+          >
+            {/* PROFILE PHOTOGRAPH */}
+            <div className="about-photo-frame mx-auto w-full max-w-[300px]">
+              <div className="about-photo-inner">
+                <img
+                  src="/profile.jpeg"
+                  alt="Portrait of Bibhu Asish Panda"
+                  className="about-profile-image"
+                />
+              </div>
+            </div>
+
+            {/* ABOUT TEXT */}
+            <div className="space-y-5 text-sm leading-8 text-slate-300 sm:text-base">
+              <p>
+                I am Bibhu Asish Panda, an Electronics and Communication
+                Engineering graduate with a strong passion for semiconductor
+                technology and integrated circuit design. I am driven by
+                curiosity about how electronic systems work at the silicon
+                level and how innovative engineering can shape the future
+                of computing.
+              </p>
+
+              <p>
+                I consider myself a dedicated and detail-oriented learner
+                who values analytical thinking, problem-solving, and
+                continuous improvement. I enjoy exploring new technologies,
+                understanding complex concepts, and translating theoretical
+                knowledge into practical engineering skills.
+              </p>
+
+              <p>
+                My professional ambition is to build a career in the
+                semiconductor industry, contribute to meaningful hardware
+                development, and continuously grow as a versatile VLSI
+                engineer. I am always eager to take on new challenges,
+                collaborate with like-minded professionals, and expand my
+                understanding of the evolving semiconductor landscape.
+              </p>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
 
         {/* SKILLS */}
         <section id="skills" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">

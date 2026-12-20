@@ -97,9 +97,12 @@ export default function CircuitBackground() {
       ctx.beginPath();
       ctx.moveTo(points[0].x, points[0].y);
       points.slice(1).forEach((point) => ctx.lineTo(point.x, point.y));
-      ctx.strokeStyle = `${circuit.color}20`;
-      ctx.lineWidth = 1;
+      ctx.strokeStyle = `${circuit.color}42`;
+      ctx.lineWidth = 1.15;
+      ctx.shadowColor = circuit.color;
+      ctx.shadowBlur = 5;
       ctx.stroke();
+      ctx.shadowBlur = 0;
 
       if (reducedMotion) return;
 
@@ -115,7 +118,7 @@ export default function CircuitBackground() {
       glow.addColorStop(1, `${circuit.color}00`);
       ctx.fillStyle = glow;
       ctx.beginPath();
-      ctx.arc(px, py, 10, 0, Math.PI * 2);
+      ctx.arc(px, py, 14, 0, Math.PI * 2);
       ctx.fill();
     };
 
@@ -132,10 +135,10 @@ export default function CircuitBackground() {
         const influence = Math.max(0, 1 - distance / 170);
         const pulse = reducedMotion ? 0.5 : 0.5 + Math.sin(time * 0.014 + node.phase) * 0.5;
 
-        ctx.globalAlpha = 0.12 + pulse * 0.13 + influence * 0.22;
+        ctx.globalAlpha = 0.24 + pulse * 0.22 + influence * 0.30;
         ctx.fillStyle = node.color;
         ctx.shadowColor = node.color;
-        ctx.shadowBlur = 2 + influence * 8;
+        ctx.shadowBlur = 5 + influence * 12;
         ctx.beginPath();
         ctx.arc(node.x, node.y, node.radius + influence * 1.5, 0, Math.PI * 2);
         ctx.fill();
@@ -146,8 +149,8 @@ export default function CircuitBackground() {
 
       if (pointer.x > 0 && pointer.y > 0) {
         const glow = ctx.createRadialGradient(pointer.x, pointer.y, 0, pointer.x, pointer.y, 170);
-        glow.addColorStop(0, "rgba(0, 229, 255, 0.055)");
-        glow.addColorStop(0.5, "rgba(139, 92, 246, 0.025)");
+        glow.addColorStop(0, "rgba(0, 229, 255, 0.12)");
+        glow.addColorStop(0.5, "rgba(139, 92, 246, 0.065)");
         glow.addColorStop(1, "rgba(139, 92, 246, 0)");
         ctx.fillStyle = glow;
         ctx.fillRect(0, 0, width, height);
