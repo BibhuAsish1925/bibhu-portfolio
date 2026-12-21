@@ -417,6 +417,8 @@ export default function Home() {
     "MEMORY DESIGN",
     "PHYSICAL DESIGN",
     "RTL → GDSII",
+    "ASIC FLOW",
+    "EMBEDDED SYSTEMS",
   ].map((item, index) => (
     <span
       key={item}
@@ -427,6 +429,8 @@ export default function Home() {
           "border-pink-400/30 bg-pink-400/10 text-pink-300",
           "border-amber-400/30 bg-amber-400/10 text-amber-300",
           "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
+          "border-orange-400/30 bg-orange-400/10 text-orange-300",
+          "border-indigo-400/30 bg-indigo-400/10 text-indigo-300",
         ][index]
       }`}
     >
