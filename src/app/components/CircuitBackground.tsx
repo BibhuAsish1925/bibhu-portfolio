@@ -77,7 +77,7 @@ export default function CircuitBackground() {
 
       for (let row = 0; row <= rows; row++) {
         for (let col = 0; col <= columns; col++) {
-          if (Math.random() > 0.48) continue;
+          if (Math.random() > 0.28) continue;
 
           nodes.push({
             x: col * spacing + (Math.random() - 0.5) * 24,
@@ -111,7 +111,7 @@ export default function CircuitBackground() {
 
           if (
             (!horizontal && !vertical) ||
-            Math.random() > 0.34
+            Math.random() > 0.24
           ) {
             continue;
           }
@@ -154,10 +154,10 @@ export default function CircuitBackground() {
         ctx.lineTo(point.x, point.y);
       });
 
-      ctx.strokeStyle = `${circuit.color}42`;
-      ctx.lineWidth = 1.15;
+      ctx.strokeStyle = `${circuit.color}30`;
+      ctx.lineWidth = 0.9;
       ctx.shadowColor = circuit.color;
-      ctx.shadowBlur = 5;
+      ctx.shadowBlur = 3;
       ctx.stroke();
 
       ctx.shadowBlur = 0;
@@ -200,8 +200,8 @@ export default function CircuitBackground() {
       if (reducedMotion) return;
 
       const signalRows = Math.max(
-        3,
-        Math.floor(height / 160)
+        1,
+        Math.floor(height / 260)
       );
 
       for (let i = 0; i < signalRows; i++) {
@@ -242,14 +242,14 @@ export default function CircuitBackground() {
           }
         }
 
-        ctx.strokeStyle = `${color}30`;
-        ctx.lineWidth = 1.0;
+        ctx.strokeStyle = `${color}1C`;
+        ctx.lineWidth = 0.85;
         ctx.shadowColor = color;
-        ctx.shadowBlur = 3;
+        ctx.shadowBlur = 1;
         ctx.stroke();
 
         // Multiple moving bright signal markers.
-        for (let pulse = 0; pulse < 2; pulse++) {
+        for (let pulse = 0; pulse < 1; pulse++) {
           const markerX =
             (
               time * speed * 2.5 +
@@ -267,7 +267,7 @@ export default function CircuitBackground() {
               : amplitude);
 
           ctx.fillStyle = color;
-          ctx.shadowBlur = 12;
+          ctx.shadowBlur = 6;
 
           ctx.beginPath();
           ctx.arc(
@@ -320,7 +320,7 @@ export default function CircuitBackground() {
 
         ctx.fillStyle = node.color;
         ctx.shadowColor = node.color;
-        ctx.shadowBlur = 5 + influence * 12;
+        ctx.shadowBlur = 3 + influence * 7;
 
         ctx.beginPath();
 
