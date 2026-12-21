@@ -528,7 +528,7 @@ export default function Home() {
         initial={{ opacity: 0, y: 28 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
-        className="text-5xl font-bold leading-[1.12] tracking-tight sm:text-6xl xl:text-7xl"
+        className="text-5xl font-bold leading-[1.12] tracking-tight sm:text-5xl xl:text-6xl"
       >
         <span className="signal-text">Bibhu Asish Panda</span>
       </motion.h1>
