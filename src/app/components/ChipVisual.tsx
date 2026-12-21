@@ -9,7 +9,8 @@ type ChipVisualProps = {
 };
 
 export default function ChipVisual({
-  src = "/RTL to GDSII_ From Code to Silicon.png",
+  // src = "/RTL to GDSII_ From Code to Silicon.png",
+  src = "/semiconductor-chip.png",
   alt = "Semiconductor processor chip",
 }: ChipVisualProps) {
   const reduceMotion = useReducedMotion();

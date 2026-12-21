@@ -388,7 +388,7 @@ export default function Home() {
         </div>
         
 
-        <div className="relative">
+        {/* <div className="relative">
   <svg
     viewBox="0 0 600 390"
     className="pointer-events-none absolute inset-0 z-10 h-full w-full"
@@ -433,10 +433,10 @@ export default function Home() {
     className="relative z-0 aspect-video w-full rounded-lg object-contain"
     loading="eager"
   />
-</div> 
+</div>  */}
 
         
-        {/* <div className="relative">
+        <div className="relative">
           <svg
             viewBox="0 0 600 390"
             className="pointer-events-none absolute inset-0 z-10 h-full w-full"
@@ -475,7 +475,9 @@ export default function Home() {
             </circle>
           </svg>
 
-          <ChipVisual /> */}
+          <ChipVisual />
+          </div>
+          
           {/* <img
             src="/rtl-to-gdsii.gif"
             alt="Animated RTL to GDSII ASIC design process"
