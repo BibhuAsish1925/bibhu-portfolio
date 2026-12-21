@@ -410,8 +410,7 @@ export default function Home() {
   initial={{ opacity: 0, y: 15 }}
   animate={{ opacity: 1, y: 0 }}
   transition={{ duration: 0.8, delay: 0.35 }}
-  className="mt-4 flex flex-wrap gap-2"
->
+  className="mt-4 flex flex-wrap justify-center gap-2 md:justify-start">
   {[
     "RTL DESIGN",
     "VERIFICATION",
@@ -537,9 +536,9 @@ export default function Home() {
         </div>
       </Panel>
 
-      <div className="absolute -right-2 top-1/4 rounded-md border border-violet-300/30 bg-[#11142d]/95 px-3 py-2 font-mono text-[10px] text-violet-200 shadow-lg sm:-right-5 sm:text-xs">
+      {/* <div className="absolute -right-2 top-1/4 rounded-md border border-violet-300/30 bg-[#11142d]/95 px-3 py-2 font-mono text-[10px] text-violet-200 shadow-lg sm:-right-5 sm:text-xs">
         RTL → GDSII
-      </div>
+      </div> */}
 
       <div className="absolute -bottom-4 -left-2 rounded-md border border-green-300/30 bg-[#071323]/95 px-3 py-2 font-mono text-[10px] text-green-200 shadow-lg sm:-left-5 sm:text-xs">
         [ CHIP DESIGN ]
