@@ -515,15 +515,6 @@ export default function Home() {
     {/* RIGHT: PROFESSIONAL INTRODUCTION */}
     <div className="order-2 text-center lg:text-left">
 
-      <motion.p
-        initial={{ opacity: 0, y: 15 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7 }}
-        className="mb-6 font-mono text-xs tracking-[0.28em] text-cyan-300"
-      >
-        Aspiring VLSI / ASIC Engineer
-      </motion.p>
-
       <motion.h1
         initial={{ opacity: 0, y: 28 }}
         animate={{ opacity: 1, y: 0 }}
@@ -532,6 +523,15 @@ export default function Home() {
       >
         <span className="signal-text">Bibhu Asish Panda</span>
       </motion.h1>
+
+      <motion.p
+        initial={{ opacity: 0, y: 15 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.7 }}
+        className="mb-6 font-mono text-xs tracking-[0.28em] text-cyan-300"
+      >
+        (Aspiring VLSI / ASIC Engineer)
+      </motion.p>
 
       <motion.div
         initial={{ opacity: 0, width: 0 }}
