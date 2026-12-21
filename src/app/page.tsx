@@ -358,113 +358,326 @@ export default function Home() {
 </nav>
 
 
-        {/* HERO */}
-        <section id="home" className="relative flex min-h-screen scroll-mt-24 items-center overflow-hidden px-6 pb-20 pt-32 md:px-12 lg:px-16">
-          <div className="pointer-events-none absolute left-[12%] top-[25%] h-72 w-72 rounded-full bg-cyan-400/[0.07] blur-[110px]" />
-          <div className="pointer-events-none absolute right-[12%] top-[20%] h-80 w-80 rounded-full bg-violet-500/[0.08] blur-[120px]" />
-          <div className="mx-auto grid w-full max-w-7xl items-center gap-14 lg:grid-cols-[1.02fr_0.98fr]">
-            <div className="text-center lg:text-left">
-              <motion.h1 initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl xl:text-6xl">
-                <span className="signal-text">Bibhu Asish Panda</span>
-              </motion.h1>
-              <motion.p initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 }} className="mt-4 font-mono text-sm tracking-[0.16em] text-sky-200 sm:text-base">
-                SEMICONDUCTOR DESIGN & DEVELOPMENT
-              </motion.p>
-              <motion.p initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.25 }} className="mx-auto mt-7 max-w-xl text-sm leading-8 text-slate-300 sm:text-base lg:mx-0">
-                Electronics and Communication Engineering graduate specializing in VLSI design, RTL development, and functional verification. Skilled in Verilog/SystemVerilog, ASIC design methodologies, CMOS fundamentals, and memory architectures, with hands-on experience across digital design, verification, and physical implementation. Passionate about semiconductor technology and innovative chip design.
-              </motion.p>
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-7 flex flex-wrap justify-center gap-2 lg:justify-start">
-                {["ASIC Design", "RTL Design", "Verification", "Physical Design", "RTL-to-GDSII"].map((tag, i) => <span key={tag} className="rounded-md border px-3 py-2 font-mono text-[11px]" style={{ borderColor: ["#00E5FF44", "#8B5CF644", "#F472B644", "#39FF8844"][i], color: ["#8DEEFF", "#B9A4FF","#8b5cf6", "#F6A8D2", "#8EF5B6"][i], background: "rgba(255,255,255,0.025)" }}>{tag}</span>)}
-              </motion.div>
-              <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.55 }} className="mt-9 flex flex-wrap justify-center gap-4 lg:justify-start">
-              <a href="#projects" className="rounded-lg bg-gradient-to-r from-cyan-600 to-blue-700 px-6 py-3 text-sm font-bold text-white transition hover:from-cyan-500 hover:to-blue-600 hover:shadow-[0_0_22px_rgba(0,229,255,0.25)]"> Explore Projects → </a>
-                <a href="https://github.com/BibhuAsish1925" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-violet-300/40 px-6 py-3 text-sm text-violet-200 transition hover:bg-violet-300/10">GitHub Profile ↗</a>
-              </motion.div>
-              <p className="mt-9 font-mono text-[10px] tracking-[0.18em] text-slate-500">RTL DESIGN <span className="text-cyan-300">/</span> VERIFICATION <span className="text-violet-300">/</span> IMPLEMENTATION</p>
-            </div>
+        
+{/* HERO */}
+<section
+  id="home"
+  className="relative flex min-h-screen scroll-mt-24 items-center overflow-hidden px-6 pb-20 pt-32 md:px-12 lg:px-16"
+>
+  <div className="pointer-events-none absolute left-[10%] top-[20%] h-72 w-72 rounded-full bg-cyan-400/[0.07] blur-[110px]" />
+  <div className="pointer-events-none absolute right-[10%] top-[20%] h-80 w-80 rounded-full bg-violet-500/[0.08] blur-[120px]" />
 
-            <motion.div initial={{ opacity: 0, scale: 0.94, y: 22 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.2 }} className="relative mx-auto w-full max-w-2xl">
-              <div className="absolute inset-12 rounded-full bg-cyan-400/[0.09] blur-[100px]" />
-              <Panel className="relative overflow-hidden p-4 shadow-[0_0_65px_rgba(0,229,255,0.06)] sm:p-6">
-                <div className="mb-3 flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] tracking-[0.16em] sm:text-xs">
-                  <span className="text-cyan-200">SILICON // CORE_ARCH</span>
-                  <span className="flex items-center gap-2 text-green-300"><span className="signal-pulse h-2 w-2 rounded-full bg-green-400" /> SYSTEM ACTIVE</span>
-                </div>
-                <div className="relative">
-                  <svg viewBox="0 0 600 390" className="pointer-events-none absolute inset-0 z-10 h-full w-full" aria-hidden="true">
-                    <defs><linearGradient id="traceGradient"><stop stopColor="#00E5FF" /><stop offset=".5" stopColor="#8B5CF6" /><stop offset="1" stopColor="#F472B6" /></linearGradient></defs>
-                    <path d="M0 90 H85 V125 H145 M600 90 H520 V125 H455 M0 300 H80 V265 H145 M600 300 H520 V265 H455" fill="none" stroke="url(#traceGradient)" strokeWidth="1.5" opacity=".45" />
-                    <circle r="3" fill="#00E5FF"><animateMotion dur="5s" repeatCount="indefinite" path="M0 90 H85 V125 H145" /></circle>
-                    <circle r="3" fill="#F472B6"><animateMotion dur="6s" repeatCount="indefinite" path="M600 300 H520 V265 H455" /></circle>
-                  </svg>
-                  <ChipVisual />
-                </div>
-                <div className="mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-center font-mono">
-                  {[["DESIGN", "RTL", "#00E5FF"], ["VERIFY", "SYSTEMVERILOG", "#FACC15"], ["IMPLEMENT", "ASIC", "#39FF88"]].map(([label, value, color]) => <div key={label}><p className="text-[9px] tracking-widest text-slate-500">{label}</p><p className="mt-1 text-[10px] sm:text-xs" style={{ color }}>{value}</p></div>)}
-                </div>
-              </Panel>
-              <div className="absolute -right-2 top-1/4 rounded-md border border-violet-300/30 bg-[#11142d]/95 px-3 py-2 font-mono text-[10px] text-violet-200 shadow-lg sm:-right-5 sm:text-xs">RTL → GDSII</div>
-              <div className="absolute -bottom-4 -left-2 rounded-md border border-green-300/30 bg-[#071323]/95 px-3 py-2 font-mono text-[10px] text-green-200 shadow-lg sm:-left-5 sm:text-xs">[ CHIP DESIGN ]</div>
-            </motion.div>
-          </div>
-          <motion.div animate={{ y: [0, 7, 0] }} transition={{ duration: 2.8, repeat: Infinity }} className="absolute bottom-5 left-1/2 -translate-x-1/2 font-mono text-[9px] tracking-[0.2em] text-slate-500">SCROLL TO EXPLORE ↓</motion.div>
-        </section>
+  <div className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
 
+    {/* LEFT: PROFESSIONAL INTRODUCTION */}
+    <div className="text-center lg:text-left">
 
-      {/* ABOUT */}
-      <section id="about" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
-        <div className="mx-auto max-w-7xl">
-        <SectionHeading index="01" eyebrow="PROFILE" title="About Me" />
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.65 }}
-            className="mt-10 grid grid-cols-1 items-center gap-12 md:grid-cols-[0.8fr_1.5fr] md:gap-16"
-          >
-            {/* PROFILE PHOTOGRAPH */}
-            <div className="about-photo-frame mx-auto w-full max-w-[300px]">
-              <div className="about-photo-inner">
-                <img
-                  src="/profile.jpeg"
-                  alt="Portrait of Bibhu Asish Panda"
-                  className="about-profile-image"
-                />
-              </div>
-            </div>
+      <motion.p
+        initial={{ opacity: 0, y: 15 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.7 }}
+        className="mb-6 font-mono text-xs tracking-[0.28em] text-cyan-300"
+      >
+        Aspiring VLSI / ASIC Engineer
+      </motion.p>
 
-            {/* ABOUT TEXT */}
-            <div className="space-y-5 text-sm leading-8 text-slate-300 sm:text-base">
-              <p>
-                I am Bibhu Asish Panda, an Electronics and Communication
-                Engineering graduate with a strong passion for semiconductor
-                technology and integrated circuit design. I am driven by
-                curiosity about how electronic systems work at the silicon
-                level and how innovative engineering can shape the future
-                of computing.
-              </p>
+      <motion.h1
+        initial={{ opacity: 0, y: 28 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        className="text-5xl font-bold leading-[1.12] tracking-tight sm:text-6xl xl:text-7xl"
+      >
+        <span className="signal-text">Bibhu Asish Panda</span>
+      </motion.h1>
 
-              <p>
-                I consider myself a dedicated and detail-oriented learner
-                who values analytical thinking, problem-solving, and
-                continuous improvement. I enjoy exploring new technologies,
-                understanding complex concepts, and translating theoretical
-                knowledge into practical engineering skills.
-              </p>
+      <motion.div
+        initial={{ opacity: 0, width: 0 }}
+        animate={{ opacity: 1, width: 90 }}
+        transition={{ duration: 0.8, delay: 0.3 }}
+        className="mx-auto mt-7 h-[3px] rounded-full bg-gradient-to-r from-cyan-400 via-violet-400 to-pink-400 lg:mx-0"
+      />
 
-              <p>
-                My professional ambition is to build a career in the
-                semiconductor industry, contribute to meaningful hardware
-                development, and continuously grow as a versatile VLSI
-                engineer. I am always eager to take on new challenges,
-                collaborate with like-minded professionals, and expand my
-                understanding of the evolving semiconductor landscape.
-              </p>
-            </div>
-          </motion.div>
+      <motion.h2
+        initial={{ opacity: 0, y: 15 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.25 }}
+        className="mt-7 text-lg font-semibold leading-relaxed text-slate-200 sm:text-xl"
+      >
+        Engineering focus
+      </motion.h2>
+
+      <motion.div
+  initial={{ opacity: 0, y: 15 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, delay: 0.35 }}
+  className="mt-4 flex flex-wrap gap-2"
+>
+  {[
+    "RTL DESIGN",
+    "VERIFICATION",
+    "MEMORY DESIGN",
+    "PHYSICAL DESIGN",
+    "RTL → GDSII",
+  ].map((item, index) => (
+    <span
+      key={item}
+      className={`rounded-md border px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] transition duration-300 hover:-translate-y-0.5 sm:text-xs ${
+        [
+          "border-cyan-400/30 bg-cyan-400/10 text-cyan-300",
+          "border-violet-400/30 bg-violet-400/10 text-violet-300",
+          "border-pink-400/30 bg-pink-400/10 text-pink-300",
+          "border-amber-400/30 bg-amber-400/10 text-amber-300",
+          "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
+        ][index]
+      }`}
+    >
+      {item}
+    </span>
+  ))}
+</motion.div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 15 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.5 }}
+        className="mt-10 flex flex-wrap justify-center gap-4 lg:justify-start"
+      >
+        <a
+          href="#projects"
+          className="rounded-lg bg-gradient-to-r from-cyan-600 to-blue-700 px-7 py-3.5 text-sm font-semibold text-white transition hover:from-cyan-500 hover:to-blue-600 hover:shadow-[0_0_22px_rgba(0,229,255,0.22)]"
+        >
+          Explore Projects →
+        </a>
+
+        <a
+          href="https://github.com/BibhuAsish1925"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-lg border border-violet-300/35 bg-violet-300/[0.04] px-7 py-3.5 text-sm font-semibold text-violet-200 transition hover:bg-violet-300/10"
+        >
+          GitHub Profile ↗
+        </a>
+      </motion.div>
+
+      <motion.p
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.7 }}
+        className="mt-12 font-mono text-[10px] tracking-[0.2em] text-slate-500"
+      >
+        DESIGNING AT THE SILICON LEVEL
+      </motion.p>
+    </div>
+
+    {/* RIGHT: SEMICONDUCTOR VISUAL */}
+    <motion.div
+      initial={{ opacity: 0, scale: 0.94, y: 22 }}
+      animate={{ opacity: 1, scale: 1, y: 0 }}
+      transition={{ duration: 0.9, delay: 0.2 }}
+      className="relative mx-auto w-full max-w-2xl"
+    >
+      <div className="absolute inset-12 rounded-full bg-cyan-400/[0.09] blur-[100px]" />
+
+      <Panel className="relative overflow-hidden p-4 shadow-[0_0_65px_rgba(0,229,255,0.06)] sm:p-6">
+        <div className="mb-3 flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] tracking-[0.16em] sm:text-xs">
+          
+          <span className="flex items-center gap-2 text-green-300">
+            <span className="signal-pulse h-2 w-2 rounded-full bg-green-400" />
+            SYSTEM ACTIVE
+          </span>
         </div>
-      </section>
+
+        <div className="relative">
+          <svg
+            viewBox="0 0 600 390"
+            className="pointer-events-none absolute inset-0 z-10 h-full w-full"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="traceGradient">
+                <stop stopColor="#00E5FF" />
+                <stop offset=".5" stopColor="#8B5CF6" />
+                <stop offset="1" stopColor="#F472B6" />
+              </linearGradient>
+            </defs>
+
+            <path
+              d="M0 90 H85 V125 H145 M600 90 H520 V125 H455 M0 300 H80 V265 H145 M600 300 H520 V265 H455"
+              fill="none"
+              stroke="url(#traceGradient)"
+              strokeWidth="1.5"
+              opacity=".45"
+            />
+
+            <circle r="3" fill="#00E5FF">
+              <animateMotion dur="5s" repeatCount="indefinite" path="M0 90 H85 V125 H145" />
+            </circle>
+
+            <circle r="3" fill="#F472B6">
+              <animateMotion dur="6s" repeatCount="indefinite" path="M600 300 H520 V265 H455" />
+            </circle>
+          </svg>
+
+          <img src="/rtl-to-gdsii.gif" alt="Animated RTL to GDSII ASIC design process" className="h-[260px] w-full rounded-lg object-contain sm:h-[300px] lg:h-[320px]" loading="eager"/>
+        </div>
+
+        <div className="mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-center font-mono">
+          {[
+            ["DESIGN", "RTL", "#00E5FF"],
+            ["VERIFY", "SYSTEMVERILOG", "#FACC15"],
+            ["IMPLEMENT", "ASIC", "#39FF88"],
+          ].map(([label, value, color]) => (
+            <div key={label}>
+              <p className="text-[9px] tracking-widest text-slate-500">{label}</p>
+              <p className="mt-1 text-[10px] sm:text-xs" style={{ color }}>
+                {value}
+              </p>
+            </div>
+          ))}
+        </div>
+      </Panel>
+
+      <div className="absolute -right-2 top-1/4 rounded-md border border-violet-300/30 bg-[#11142d]/95 px-3 py-2 font-mono text-[10px] text-violet-200 shadow-lg sm:-right-5 sm:text-xs">
+        RTL → GDSII
+      </div>
+
+      <div className="absolute -bottom-4 -left-2 rounded-md border border-green-300/30 bg-[#071323]/95 px-3 py-2 font-mono text-[10px] text-green-200 shadow-lg sm:-left-5 sm:text-xs">
+        [ CHIP DESIGN ]
+      </div>
+    </motion.div>
+  </div>
+
+  <motion.div
+    animate={{ y: [0, 7, 0] }}
+    transition={{ duration: 2.8, repeat: Infinity }}
+    className="absolute bottom-5 left-1/2 -translate-x-1/2 font-mono text-[9px] tracking-[0.2em] text-slate-500"
+  >
+    SCROLL TO EXPLORE ↓
+  </motion.div>
+</section>
+
+
+
+      
+{/* ABOUT */}
+<section
+  id="about"
+  className="relative scroll-mt-24 px-6 py-28 md:px-12 lg:px-20"
+>
+  <div className="mx-auto max-w-7xl">
+
+    <SectionHeading
+      index="01"
+      eyebrow="PROFILE"
+      title="About Me"
+    />
+
+    <motion.div
+      variants={fadeUp}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.65 }}
+      className="mt-14 grid grid-cols-1 items-center gap-12 lg:grid-cols-[0.75fr_1.6fr] lg:gap-20"
+    >
+
+      {/* LEFT: CIRCULAR PROFILE */}
+      <div className="flex flex-col items-center text-center">
+
+        <div className="about-photo-frame">
+          <div className="about-photo-inner">
+            <img
+              src="/profile.jpeg"
+              alt="Portrait of Bibhu Asish Panda"
+              className="about-profile-image"
+            />
+          </div>
+        </div>
+
+        <h3 className="mt-7 text-xl font-semibold text-white">
+          Bibhu Asish Panda
+        </h3>
+
+        <p className="mt-2 font-mono text-[11px] tracking-[0.18em] text-cyan-300">
+          VLSI ENGINEER
+        </p>
+
+        <p className="mt-2 text-sm text-slate-400">
+          Electronics & Communication Engineering
+        </p>
+
+        <div className="mt-5 flex items-center gap-2">
+          <span className="h-2 w-2 rounded-full bg-green-400 shadow-[0_0_10px_#39FF88]" />
+          <span className="font-mono text-[10px] tracking-wider text-slate-400">
+            OPEN TO RELEVANT OPPORTUNITIES
+          </span>
+        </div>
+      </div>
+
+      {/* RIGHT: PROFESSIONAL PROFILE */}
+      <div className="relative">
+
+        <div className="absolute -left-5 top-0 hidden h-full w-px bg-gradient-to-b from-cyan-400/70 via-violet-400/30 to-transparent lg:block" />
+
+        <div className="space-y-6 lg:pl-8">
+
+          <div>
+            <p className="font-mono text-xs tracking-[0.2em] text-cyan-300">
+              WHO I AM
+            </p>
+
+            <h3 className="mt-3 text-2xl font-semibold leading-snug text-white sm:text-3xl">
+              
+              <span className="signal-text"> Exploring semiconductor technology through design and innovation.</span>
+            </h3>
+          </div>
+
+          <p className="text-sm leading-8 text-slate-300 sm:text-base">
+            I am an Electronics and Communication Engineering graduate
+            with a strong passion for semiconductor technology and
+            integrated circuit design. I am particularly interested in
+            understanding how electronic systems work at the silicon
+            level and how innovative engineering shapes modern computing.
+          </p>
+
+          <p className="text-sm leading-8 text-slate-300 sm:text-base">
+            My technical interests span digital design, RTL development,
+            functional verification, ASIC implementation, CMOS circuits,
+            and memory architectures. I enjoy translating theoretical
+            concepts into practical engineering implementations while
+            continuously strengthening my technical capabilities.
+          </p>
+
+          <p className="text-sm leading-8 text-slate-300 sm:text-base">
+            My professional ambition is to contribute to meaningful
+            semiconductor and hardware development, grow as a versatile
+            VLSI engineer, and collaborate with professionals working
+            on innovative chip design technologies.
+          </p>
+
+          <div className="flex flex-wrap gap-2 pt-2">
+            {[
+              "RTL DESIGN",
+              "FUNCTIONAL VERIFICATION",
+              "ASIC DESIGN",
+              "CMOS",
+              "MEMORY ARCHITECTURE",
+            ].map((item) => (
+              <span
+                key={item}
+                className="rounded-md border border-cyan-300/15 bg-cyan-300/[0.04] px-3 py-2 font-mono text-[9px] tracking-wider text-slate-300"
+              >
+                {item}
+              </span>
+            ))}
+          </div>
+
+        </div>
+      </div>
+    </motion.div>
+  </div>
+</section>
+
 
 
         {/* SKILLS */}
