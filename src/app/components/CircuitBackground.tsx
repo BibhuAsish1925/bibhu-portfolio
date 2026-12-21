@@ -77,7 +77,7 @@ export default function CircuitBackground() {
 
       for (let row = 0; row <= rows; row++) {
         for (let col = 0; col <= columns; col++) {
-          if (Math.random() > 0.62) continue;
+          if (Math.random() > 0.48) continue;
 
           nodes.push({
             x: col * spacing + (Math.random() - 0.5) * 24,
@@ -200,8 +200,8 @@ export default function CircuitBackground() {
       if (reducedMotion) return;
 
       const signalRows = Math.max(
-        5,
-        Math.floor(height / 115)
+        3,
+        Math.floor(height / 160)
       );
 
       for (let i = 0; i < signalRows; i++) {
@@ -242,10 +242,10 @@ export default function CircuitBackground() {
           }
         }
 
-        ctx.strokeStyle = `${color}35`;
-        ctx.lineWidth = 1.15;
+        ctx.strokeStyle = `${color}30`;
+        ctx.lineWidth = 1.0;
         ctx.shadowColor = color;
-        ctx.shadowBlur = 5;
+        ctx.shadowBlur = 3;
         ctx.stroke();
 
         // Multiple moving bright signal markers.
