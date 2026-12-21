@@ -218,17 +218,23 @@ const interests = [
   ["Analog & Mixed-Signal Design", "CMOS circuits, analog front-ends, and transistor-level circuit exploration.", "CIRCUIT DESIGN", "#FACC15"],
 ];
 
-function SectionHeading({ index, eyebrow, title, accent }: { index: string; eyebrow: string; title: string; accent?: string }) {
+
+function SectionHeading({ index, eyebrow, title }: { index: string; eyebrow: string; title: string }) {
   return (
     <div className="mb-12">
-      <p className="mb-3 font-mono text-xs tracking-[0.28em] text-sky-300">{index} / {eyebrow}</p>
-      <h2 className="section-heading text-3xl font-bold tracking-tight text-white md:text-5xl">
-        {title} {accent && <span className="signal-text">{accent}</span>}
+      <p className="mb-3 font-mono text-xs tracking-[0.28em] text-sky-300">
+        {index} / {eyebrow}
+      </p>
+
+      <h2 className="section-heading signal-text text-3xl font-bold tracking-tight md:text-5xl">
+        {title}
       </h2>
+
       <div className="section-line mt-6 w-28" />
     </div>
   );
 }
+
 
 function Panel({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return <div className={`tech-panel rounded-2xl ${className}`}>{children}</div>;
@@ -358,9 +364,6 @@ export default function Home() {
           <div className="pointer-events-none absolute right-[12%] top-[20%] h-80 w-80 rounded-full bg-violet-500/[0.08] blur-[120px]" />
           <div className="mx-auto grid w-full max-w-7xl items-center gap-14 lg:grid-cols-[1.02fr_0.98fr]">
             <div className="text-center lg:text-left">
-              <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="mb-6 inline-flex items-center gap-3 rounded-full border border-cyan-300/20 bg-cyan-300/[0.05] px-4 py-2 font-mono text-[10px] tracking-[0.16em] text-cyan-200 sm:text-xs">
-              <span className="signal-pulse h-2 w-2 rounded-full bg-green-400" /> VLSI ENGINEER <span className="text-violet-300">/</span> ASIC <span className="text-pink-300">/</span> RTL <span className="text-violet-300">/</span> VERIFICATION <span className="text-pink-300">/</span> PD
-              </motion.p>
               <motion.h1 initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl xl:text-6xl">
                 <span className="signal-text">Bibhu Asish Panda</span>
               </motion.h1>
@@ -374,7 +377,7 @@ export default function Home() {
                 {["ASIC Design", "RTL Design", "Verification", "Physical Design", "RTL-to-GDSII"].map((tag, i) => <span key={tag} className="rounded-md border px-3 py-2 font-mono text-[11px]" style={{ borderColor: ["#00E5FF44", "#8B5CF644", "#F472B644", "#39FF8844"][i], color: ["#8DEEFF", "#B9A4FF","#8b5cf6", "#F6A8D2", "#8EF5B6"][i], background: "rgba(255,255,255,0.025)" }}>{tag}</span>)}
               </motion.div>
               <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.55 }} className="mt-9 flex flex-wrap justify-center gap-4 lg:justify-start">
-                <a href="#projects" className="rounded-lg bg-gradient-to-r from-cyan-300 to-sky-400 px-6 py-3 text-sm font-bold text-[#04101b] transition hover:shadow-[0_0_28px_rgba(0,229,255,0.2)]">Explore Projects →</a>
+              <a href="#projects" className="rounded-lg bg-gradient-to-r from-cyan-600 to-blue-700 px-6 py-3 text-sm font-bold text-white transition hover:from-cyan-500 hover:to-blue-600 hover:shadow-[0_0_22px_rgba(0,229,255,0.25)]"> Explore Projects → </a>
                 <a href="https://github.com/BibhuAsish1925" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-violet-300/40 px-6 py-3 text-sm text-violet-200 transition hover:bg-violet-300/10">GitHub Profile ↗</a>
               </motion.div>
               <p className="mt-9 font-mono text-[10px] tracking-[0.18em] text-slate-500">RTL DESIGN <span className="text-cyan-300">/</span> VERIFICATION <span className="text-violet-300">/</span> IMPLEMENTATION</p>
@@ -411,8 +414,7 @@ export default function Home() {
       {/* ABOUT */}
       <section id="about" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
         <div className="mx-auto max-w-7xl">
-          <SectionHeading index="01" eyebrow="PROFILE" title="About" accent="Me" />
-
+        <SectionHeading index="01" eyebrow="PROFILE" title="About Me" />
           <motion.div
             variants={fadeUp}
             initial="hidden"
@@ -468,8 +470,7 @@ export default function Home() {
         {/* SKILLS */}
         <section id="skills" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
           <div className="mx-auto max-w-7xl">
-            <SectionHeading index="02" eyebrow="TECHNICAL EXPERTISE" title="Technical" accent="Skills" />
-            <p className="mb-10 max-w-3xl text-sm leading-7 text-slate-400 sm:text-base">A comprehensive overview of my technical knowledge, tools, and engineering capabilities across digital design, verification, ASIC implementation, and semiconductor technologies.</p>
+          <SectionHeading index="02" eyebrow="TECHNICAL EXPERTISE" title="Technical Skills" />            <p className="mb-10 max-w-3xl text-sm leading-7 text-slate-400 sm:text-base">A comprehensive overview of my technical knowledge, tools, and engineering capabilities across digital design, verification, ASIC implementation, and semiconductor technologies.</p>
             <div className="flex flex-col gap-4">
               {skillGroups.map(([title, description, color], i) => <motion.div key={title} variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.45, delay: i * 0.035 }} className="tech-panel group rounded-xl px-6 py-5 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300/30 hover:shadow-[0_8px_30px_rgba(0,229,255,0.06)]" style={{ borderLeft: `2px solid ${color}88` }}>
                 <div className="mb-3 flex items-center gap-3"><span className="font-mono text-xs" style={{ color }}>{String(i + 1).padStart(2, "0")}</span><h3 className="text-base font-semibold sm:text-lg" style={{ color }}>{title}</h3></div>
@@ -483,7 +484,7 @@ export default function Home() {
         {/* PROJECTS */}
         <section id="projects" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
           <div className="mx-auto max-w-7xl">
-            <SectionHeading index="03" eyebrow="SELECTED WORK" title="Featured" accent="Projects" />
+          <SectionHeading index="03" eyebrow="SELECTED WORK" title="Featured Projects" />
 
             <p className="mt-[-1.5rem] max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">
               A selection of digital design, ASIC, memory, analog, and hardware engineering projects.
@@ -606,8 +607,7 @@ export default function Home() {
         {/* PRACTICE */}
         <section id="practice" className="relative scroll-mt-24 border-y border-sky-300/10 bg-gradient-to-br from-[#081426]/90 via-[#071323]/80 to-[#11142d]/70 px-6 py-24 md:px-12 lg:px-20">
           <div className="mx-auto max-w-7xl">
-            <SectionHeading index="04" eyebrow="HANDS-ON DEVELOPMENT" title="HDL & Scripting" accent="Lab" />
-            <p className="mt-[-1.5rem] max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">A growing collection of coding exercises, RTL experiments, verification examples, and automation scripts documenting my continuous learning journey in VLSI and digital design.</p>
+          <SectionHeading index="04" eyebrow="HANDS-ON DEVELOPMENT" title="HDL & Scripting Lab" />            <p className="mt-[-1.5rem] max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">A growing collection of coding exercises, RTL experiments, verification examples, and automation scripts documenting my continuous learning journey in VLSI and digital design.</p>
             <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
               {labs.map((lab, i) => <motion.article key={lab.no} variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.45, delay: i * 0.05 }} whileHover={{ y: -5 }} className="tech-panel group flex flex-col rounded-2xl p-6">
                 <div className="flex items-center justify-between"><span className="font-mono text-xs text-violet-200">LAB / {lab.no}</span><span className="h-2 w-2 rounded-full bg-cyan-300 shadow-[0_0_10px_#00E5FF]" /></div>
@@ -626,7 +626,7 @@ export default function Home() {
         {/* EXPERIENCE */}
         <section id="experience" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
           <div className="mx-auto max-w-6xl">
-            <SectionHeading index="05" eyebrow="PROFESSIONAL JOURNEY" title="Experience &" accent="Training" />
+          <SectionHeading index="05" eyebrow="PROFESSIONAL JOURNEY" title="Experience & Training" />
             <p className="mb-10 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base"> Academic project awards, professional certifications, technical training, internships, and learning achievements throughout my journey in electronics and semiconductor engineering.</p>
             <div className="space-y-5 border-l border-sky-300/25 pl-6">
               {experience.map((item) => <motion.article key={item.title} variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.5 }} className="relative">
@@ -640,7 +640,7 @@ export default function Home() {
         {/* CERTIFICATIONS */}
         <section id="certifications" className="relative scroll-mt-24 border-y border-violet-300/10 bg-gradient-to-br from-[#081426]/80 via-[#071323]/85 to-[#11142d]/75 px-6 py-24 md:px-12 lg:px-20">
           <div className="mx-auto max-w-7xl">
-            <SectionHeading index="06" eyebrow="CREDENTIALS & MILESTONES" title="Certifications &" accent="Achievements" />
+          <SectionHeading index="06" eyebrow="CREDENTIALS & MILESTONES" title="Certifications & Achievements" />
             <p className="mb-10 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">Professional certifications, technical training, internships, and academic learning completed throughout my journey in electronics and semiconductor engineering.</p>
             
 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -692,7 +692,7 @@ export default function Home() {
         {/* EDUCATION */}
         <section id="education" className="scroll-mt-24 px-6 py-24 md:px-12 lg:px-20">
           <div className="mx-auto max-w-6xl">
-            <SectionHeading index="07" eyebrow="ACADEMICS" title="Education" />
+          <SectionHeading index="07" eyebrow="ACADEMICS" title="Education" />
             <div className="max-w-4xl space-y-5">
               {[
                 ["2022 – 2026", "B.Tech — Electronics and Communication Engineering", "Silicon University, Bhubaneswar", "CGPA: 9.06"],
@@ -706,8 +706,7 @@ export default function Home() {
         {/* RESEARCH */}
         <section id="research" className="relative scroll-mt-24 border-y border-green-300/10 bg-gradient-to-br from-[#081426]/80 via-[#071323]/85 to-[#11142d]/75 px-6 py-24 md:px-12 lg:px-20">
           <div className="mx-auto max-w-7xl">
-            <SectionHeading index="08" eyebrow="BEYOND THE DESIGN" title="Research &" accent="Technical Interests" />
-            <p className="mb-10 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">Exploring concepts and emerging technologies shaping the future of semiconductor design.</p>
+          <SectionHeading index="08" eyebrow="BEYOND THE DESIGN" title="Research & Technical Interests" />            <p className="mb-10 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">Exploring concepts and emerging technologies shaping the future of semiconductor design.</p>
             <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
               {interests.map(([title, description, tag, color]) => <Panel key={title} className="group p-6 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300/30 hover:shadow-[0_10px_35px_rgba(0,229,255,0.06)]"><p className="font-mono text-[10px] tracking-[0.18em]" style={{ color }}>{tag}</p><h3 className="mt-4 text-lg font-semibold text-white">{title}</h3><p className="mt-3 text-sm leading-7 text-slate-400">{description}</p><div className="mt-5 h-px w-16" style={{ background: color }} /></Panel>)}
             </div>
