@@ -359,6 +359,7 @@ export default function Home() {
 
 
         
+
 {/* HERO */}
 <section
   id="home"
@@ -367,10 +368,103 @@ export default function Home() {
   <div className="pointer-events-none absolute left-[10%] top-[20%] h-72 w-72 rounded-full bg-cyan-400/[0.07] blur-[110px]" />
   <div className="pointer-events-none absolute right-[10%] top-[20%] h-80 w-80 rounded-full bg-violet-500/[0.08] blur-[120px]" />
 
-  <div className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+  <div className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
 
-    {/* LEFT: PROFESSIONAL INTRODUCTION */}
-    <div className="text-center lg:text-left">
+    {/* LEFT: SEMICONDUCTOR VISUAL */}
+    <motion.div
+      initial={{ opacity: 0, scale: 0.94, y: 22 }}
+      animate={{ opacity: 1, scale: 1, y: 0 }}
+      transition={{ duration: 0.9, delay: 0.2 }}
+      className="relative order-1 mx-auto w-full max-w-2xl"
+    >
+      <div className="absolute inset-12 rounded-full bg-cyan-400/[0.09] blur-[100px]" />
+
+      <Panel className="relative overflow-hidden p-4 shadow-[0_0_65px_rgba(0,229,255,0.06)] sm:p-6">
+        <div className="mb-3 flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] tracking-[0.16em] sm:text-xs">
+          <span className="flex items-center gap-2 text-green-300">
+            <span className="signal-pulse h-2 w-2 rounded-full bg-green-400" />
+            SYSTEM ACTIVE
+          </span>
+        </div>
+
+        <div className="relative">
+          <svg
+            viewBox="0 0 600 390"
+            className="pointer-events-none absolute inset-0 z-10 h-full w-full"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="traceGradient">
+                <stop stopColor="#00E5FF" />
+                <stop offset=".5" stopColor="#8B5CF6" />
+                <stop offset="1" stopColor="#F472B6" />
+              </linearGradient>
+            </defs>
+
+            <path
+              d="M0 90 H85 V125 H145 M600 90 H520 V125 H455 M0 300 H80 V265 H145 M600 300 H520 V265 H455"
+              fill="none"
+              stroke="url(#traceGradient)"
+              strokeWidth="1.5"
+              opacity=".45"
+            />
+
+            <circle r="3" fill="#00E5FF">
+              <animateMotion
+                dur="5s"
+                repeatCount="indefinite"
+                path="M0 90 H85 V125 H145"
+              />
+            </circle>
+
+            <circle r="3" fill="#F472B6">
+              <animateMotion
+                dur="6s"
+                repeatCount="indefinite"
+                path="M600 300 H520 V265 H455"
+              />
+            </circle>
+          </svg>
+
+          <ChipVisual />
+          {/* <img
+            src="/rtl-to-gdsii.gif"
+            alt="Animated RTL to GDSII ASIC design process"
+            className="h-[260px] w-full rounded-lg object-contain sm:h-[300px] lg:h-[320px]"
+            loading="eager"
+          /> */}
+        </div>
+
+        <div className="mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-center font-mono">
+          {[
+            ["DESIGN", "RTL", "#00E5FF"],
+            ["VERIFY", "SYSTEMVERILOG", "#FACC15"],
+            ["IMPLEMENT", "ASIC", "#39FF88"],
+          ].map(([label, value, color]) => (
+            <div key={label}>
+              <p className="text-[9px] tracking-widest text-slate-500">
+                {label}
+              </p>
+              <p className="mt-1 text-[10px] sm:text-xs" style={{ color }}>
+                {value}
+              </p>
+            </div>
+          ))}
+        </div>
+      </Panel>
+
+      {/* FLOATING CHIP LABEL */}
+      {/* <div className="absolute -right-2 top-1/4 rounded-md border border-violet-300/30 bg-[#11142d]/95 px-3 py-2 font-mono text-[10px] text-violet-200 shadow-lg sm:-right-5 sm:text-xs">
+        RTL → GDSII
+      </div> */}
+
+      <div className="absolute -bottom-4 -left-2 rounded-md border border-green-300/30 bg-[#071323]/95 px-3 py-2 font-mono text-[10px] text-green-200 shadow-lg sm:-left-5 sm:text-xs">
+        [ CHIP DESIGN ]
+      </div>
+    </motion.div>
+
+    {/* RIGHT: PROFESSIONAL INTRODUCTION */}
+    <div className="order-2 text-center lg:text-left">
 
       <motion.p
         initial={{ opacity: 0, y: 15 }}
@@ -406,39 +500,42 @@ export default function Home() {
         Engineering focus
       </motion.h2>
 
+      {/* ENGINEERING SKILL BLOCKS */}
       <motion.div
-  initial={{ opacity: 0, y: 15 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 0.8, delay: 0.35 }}
-  className="mt-4 flex flex-wrap justify-center gap-2 md:justify-start">
-  {[
-    "RTL DESIGN",
-    "VERIFICATION",
-    "MEMORY DESIGN",
-    "PHYSICAL DESIGN",
-    "RTL → GDSII",
-    "ASIC FLOW",
-    "EMBEDDED SYSTEMS",
-  ].map((item, index) => (
-    <span
-      key={item}
-      className={`rounded-md border px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] transition duration-300 hover:-translate-y-0.5 sm:text-xs ${
-        [
-          "border-cyan-400/30 bg-cyan-400/10 text-cyan-300",
-          "border-violet-400/30 bg-violet-400/10 text-violet-300",
-          "border-pink-400/30 bg-pink-400/10 text-pink-300",
-          "border-amber-400/30 bg-amber-400/10 text-amber-300",
-          "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
-          "border-orange-400/30 bg-orange-400/10 text-orange-300",
-          "border-indigo-400/30 bg-indigo-400/10 text-indigo-300",
-        ][index]
-      }`}
-    >
-      {item}
-    </span>
-  ))}
-</motion.div>
+        initial={{ opacity: 0, y: 15 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.35 }}
+        className="mt-4 flex flex-wrap justify-center gap-2 lg:justify-start"
+      >
+        {[
+          "RTL DESIGN",
+          "VERIFICATION",
+          "MEMORY DESIGN",
+          "PHYSICAL DESIGN",
+          "RTL → GDSII",
+          "ASIC FLOW",
+          "EMBEDDED SYSTEMS",
+        ].map((item, index) => (
+          <span
+            key={item}
+            className={`rounded-md border px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] transition duration-300 hover:-translate-y-0.5 sm:text-xs ${
+              [
+                "border-cyan-400/30 bg-cyan-400/10 text-cyan-300",
+                "border-violet-400/30 bg-violet-400/10 text-violet-300",
+                "border-pink-400/30 bg-pink-400/10 text-pink-300",
+                "border-amber-400/30 bg-amber-400/10 text-amber-300",
+                "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
+                "border-orange-400/30 bg-orange-400/10 text-orange-300",
+                "border-indigo-400/30 bg-indigo-400/10 text-indigo-300",
+              ][index]
+            }`}
+          >
+            {item}
+          </span>
+        ))}
+      </motion.div>
 
+      {/* ACTION BUTTONS */}
       <motion.div
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
@@ -471,85 +568,9 @@ export default function Home() {
         DESIGNING AT THE SILICON LEVEL
       </motion.p>
     </div>
-
-    {/* RIGHT: SEMICONDUCTOR VISUAL */}
-    <motion.div
-      initial={{ opacity: 0, scale: 0.94, y: 22 }}
-      animate={{ opacity: 1, scale: 1, y: 0 }}
-      transition={{ duration: 0.9, delay: 0.2 }}
-      className="relative mx-auto w-full max-w-2xl"
-    >
-      <div className="absolute inset-12 rounded-full bg-cyan-400/[0.09] blur-[100px]" />
-
-      <Panel className="relative overflow-hidden p-4 shadow-[0_0_65px_rgba(0,229,255,0.06)] sm:p-6">
-        <div className="mb-3 flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] tracking-[0.16em] sm:text-xs">
-          
-          <span className="flex items-center gap-2 text-green-300">
-            <span className="signal-pulse h-2 w-2 rounded-full bg-green-400" />
-            SYSTEM ACTIVE
-          </span>
-        </div>
-
-        <div className="relative">
-          <svg
-            viewBox="0 0 600 390"
-            className="pointer-events-none absolute inset-0 z-10 h-full w-full"
-            aria-hidden="true"
-          >
-            <defs>
-              <linearGradient id="traceGradient">
-                <stop stopColor="#00E5FF" />
-                <stop offset=".5" stopColor="#8B5CF6" />
-                <stop offset="1" stopColor="#F472B6" />
-              </linearGradient>
-            </defs>
-
-            <path
-              d="M0 90 H85 V125 H145 M600 90 H520 V125 H455 M0 300 H80 V265 H145 M600 300 H520 V265 H455"
-              fill="none"
-              stroke="url(#traceGradient)"
-              strokeWidth="1.5"
-              opacity=".45"
-            />
-
-            <circle r="3" fill="#00E5FF">
-              <animateMotion dur="5s" repeatCount="indefinite" path="M0 90 H85 V125 H145" />
-            </circle>
-
-            <circle r="3" fill="#F472B6">
-              <animateMotion dur="6s" repeatCount="indefinite" path="M600 300 H520 V265 H455" />
-            </circle>
-          </svg>
-          <ChipVisual />
-          {/* <img src="/rtl-to-gdsii.gif" alt="Animated RTL to GDSII ASIC design process" className="h-[260px] w-full rounded-lg object-contain sm:h-[300px] lg:h-[320px]" loading="eager"/> */}
-        </div>
-
-        <div className="mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-center font-mono">
-          {[
-            ["DESIGN", "RTL", "#00E5FF"],
-            ["VERIFY", "SYSTEMVERILOG", "#FACC15"],
-            ["IMPLEMENT", "ASIC", "#39FF88"],
-          ].map(([label, value, color]) => (
-            <div key={label}>
-              <p className="text-[9px] tracking-widest text-slate-500">{label}</p>
-              <p className="mt-1 text-[10px] sm:text-xs" style={{ color }}>
-                {value}
-              </p>
-            </div>
-          ))}
-        </div>
-      </Panel>
-
-      {/* <div className="absolute -right-2 top-1/4 rounded-md border border-violet-300/30 bg-[#11142d]/95 px-3 py-2 font-mono text-[10px] text-violet-200 shadow-lg sm:-right-5 sm:text-xs">
-        RTL → GDSII
-      </div> */}
-
-      <div className="absolute -bottom-4 -left-2 rounded-md border border-green-300/30 bg-[#071323]/95 px-3 py-2 font-mono text-[10px] text-green-200 shadow-lg sm:-left-5 sm:text-xs">
-        [ CHIP DESIGN ]
-      </div>
-    </motion.div>
   </div>
 
+  {/* SCROLL INDICATOR */}
   <motion.div
     animate={{ y: [0, 7, 0] }}
     transition={{ duration: 2.8, repeat: Infinity }}
@@ -558,6 +579,7 @@ export default function Home() {
     SCROLL TO EXPLORE ↓
   </motion.div>
 </section>
+
 
 
 
