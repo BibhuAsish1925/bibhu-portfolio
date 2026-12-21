@@ -517,8 +517,8 @@ export default function Home() {
               <animateMotion dur="6s" repeatCount="indefinite" path="M600 300 H520 V265 H455" />
             </circle>
           </svg>
-
-          <img src="/rtl-to-gdsii.gif" alt="Animated RTL to GDSII ASIC design process" className="h-[260px] w-full rounded-lg object-contain sm:h-[300px] lg:h-[320px]" loading="eager"/>
+          <ChipVisual />
+          {/* <img src="/rtl-to-gdsii.gif" alt="Animated RTL to GDSII ASIC design process" className="h-[260px] w-full rounded-lg object-contain sm:h-[300px] lg:h-[320px]" loading="eager"/> */}
         </div>
 
         <div className="mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-center font-mono">
