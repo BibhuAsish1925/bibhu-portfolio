@@ -386,8 +386,57 @@ export default function Home() {
             SYSTEM ACTIVE
           </span>
         </div>
+        
 
         <div className="relative">
+  <svg
+    viewBox="0 0 600 390"
+    className="pointer-events-none absolute inset-0 z-10 h-full w-full"
+    aria-hidden="true"
+  >
+    <defs>
+      <linearGradient id="traceGradient">
+        <stop stopColor="#00E5FF" />
+        <stop offset=".5" stopColor="#8B5CF6" />
+        <stop offset="1" stopColor="#F472B6" />
+      </linearGradient>
+    </defs>
+
+    <path
+      d="M0 90 H85 V125 H145 M600 90 H520 V125 H455 M0 300 H80 V265 H145 M600 300 H520 V265 H455"
+      fill="none"
+      stroke="url(#traceGradient)"
+      strokeWidth="1.5"
+      opacity=".45"
+    />
+
+    <circle r="3" fill="#00E5FF">
+      <animateMotion
+        dur="5s"
+        repeatCount="indefinite"
+        path="M0 90 H85 V125 H145"
+      />
+    </circle>
+
+    <circle r="3" fill="#F472B6">
+      <animateMotion
+        dur="6s"
+        repeatCount="indefinite"
+        path="M600 300 H520 V265 H455"
+      />
+    </circle>
+  </svg>
+
+  <img
+    src="/rtl-to-gdsii.gif"
+    alt="RTL to GDSII — From Code to Silicon"
+    className="relative z-0 aspect-video w-full rounded-lg object-contain"
+    loading="eager"
+  />
+</div> 
+
+        
+        {/* <div className="relative">
           <svg
             viewBox="0 0 600 390"
             className="pointer-events-none absolute inset-0 z-10 h-full w-full"
@@ -426,14 +475,14 @@ export default function Home() {
             </circle>
           </svg>
 
-          <ChipVisual />
+          <ChipVisual /> */}
           {/* <img
             src="/rtl-to-gdsii.gif"
             alt="Animated RTL to GDSII ASIC design process"
             className="h-[260px] w-full rounded-lg object-contain sm:h-[300px] lg:h-[320px]"
             loading="eager"
-          /> */}
-        </div>
+          /> 
+        </div>*/}
 
         <div className="mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-center font-mono">
           {[
