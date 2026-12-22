@@ -463,14 +463,14 @@ export default function Home() {
     <div className="order-2 text-center lg:text-left">
 
       {/* PROFESSIONAL DESIGNATION */}
-      <motion.p
+      {/* <motion.p
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
         className="mb-4 font-mono text-[11px] tracking-[0.22em] text-cyan-300 sm:text-xs"
       >
         ASPIRING VLSI / ASIC ENGINEER
-      </motion.p>
+      </motion.p> */}
 
       {/* NAME */}
       <motion.h1
@@ -501,7 +501,7 @@ export default function Home() {
         transition={{ duration: 0.8, delay: 0.25 }}
         className="mt-6 text-base font-semibold leading-relaxed text-slate-200 sm:text-lg"
       >
-        RTL Design & Semiconductor Engineering
+        ASPIRING VLSI / ASIC ENGINEER
       </motion.h2>
 
       {/* SHORT PROFESSIONAL BIO */}
@@ -511,10 +511,7 @@ export default function Home() {
         transition={{ duration: 0.8, delay: 0.3 }}
         className="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-300 lg:mx-0"
       >
-        Electronics and Communication Engineering graduate focused on RTL
-        design, functional verification, memory architectures, and ASIC
-        implementation. Passionate about semiconductor technology, digital
-        design, and transforming innovative ideas into silicon.
+        Electronics and Communication Engineering graduate specializing in VLSI and ASIC design, with a focus on RTL development, design verification, memory architectures, and physical design. Driven to develop efficient digital systems and contribute to innovative semiconductor technologies.
       </motion.p>
 
 
