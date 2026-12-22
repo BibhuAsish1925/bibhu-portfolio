@@ -648,45 +648,6 @@ export default function Home() {
       </div>
 
 
-      {/* ENGINEERING FOCUS */}
-<div className="pt-3">
-  <h4 className="mb-4 text-center font-mono text-xs font-semibold tracking-[0.2em] text-cyan-300">
-    ENGINEERING FOCUS
-  </h4>
-
-  <div className="flex flex-wrap justify-center gap-2">
-    {[
-      "RTL DESIGN",
-      "VERIFICATION",
-      "MEMORY DESIGN",
-      "PHYSICAL DESIGN",
-      "RTL → GDSII",
-      "ASIC FLOW",
-      "EMBEDDED SYSTEMS",
-    ].map((item, index) => (
-      <span
-        key={item}
-        className={`rounded-md border px-3 py-2 font-mono text-[9px] tracking-wider transition duration-300 hover:-translate-y-0.5 sm:text-[10px] ${
-          [
-            "border-cyan-400/30 bg-cyan-400/10 text-cyan-300",
-            "border-violet-400/30 bg-violet-400/10 text-violet-300",
-            "border-pink-400/30 bg-pink-400/10 text-pink-300",
-            "border-amber-400/30 bg-amber-400/10 text-amber-300",
-            "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
-            "border-orange-400/30 bg-orange-400/10 text-orange-300",
-            "border-indigo-400/30 bg-indigo-400/10 text-indigo-300",
-          ][index]
-        }`}
-      >
-        {item}
-      </span>
-    ))}
-  </div>
-</div> 
-
-
-
-
       {/* RIGHT: PROFESSIONAL PROFILE */}
       <div className="relative">
 
@@ -729,7 +690,7 @@ export default function Home() {
           </p>
 
           
-{/* ENGINEERING FOCUS
+{/* ENGINEERING FOCUS */}
 <div className="pt-3">
   <h4 className="mb-4 text-center font-mono text-xs font-semibold tracking-[0.2em] text-cyan-300">
     ENGINEERING FOCUS
@@ -763,7 +724,7 @@ export default function Home() {
       </span>
     ))}
   </div>
-</div> */}
+</div>
 
 
         </div>
