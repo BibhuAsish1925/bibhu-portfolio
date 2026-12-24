@@ -524,7 +524,7 @@ export default function Home() {
 >
   {/* RESUME */}
 <a
-  href="/Bibhu Asish Panda-SY02.pdf"
+  href="/Bibhu Asish Panda - standard one.pdf"
   target="_blank"
   rel="noopener noreferrer"
   className="flex items-center justify-center rounded-lg border border-cyan-400/30 bg-cyan-400/10 px-4 py-3 text-center text-xs font-semibold text-cyan-300 transition hover:-translate-y-1 hover:border-cyan-400/60 hover:bg-cyan-400/20 sm:px-5 sm:text-sm"
