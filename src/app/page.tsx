@@ -520,7 +520,7 @@ export default function Home() {
   initial={{ opacity: 0, y: 15 }}
   animate={{ opacity: 1, y: 0 }}
   transition={{ duration: 0.6, delay: 0.5 }}
-  className="mt-8 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap lg:justify-start"
+  className="mt-8 grid grid-cols-2 justify-items-center gap-3 sm:flex sm:flex-wrap sm:justify-center lg:justify-center"
 >
   {/* RESUME */}
 <a
